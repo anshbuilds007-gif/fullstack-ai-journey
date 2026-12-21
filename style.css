@@ -1,0 +1,245 @@
+      @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            height: 70px;
+            position: relative;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+
+            ul {
+                height: 70px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                gap: 100px;
+
+            }
+
+            li {
+                list-style: none;
+
+            }
+
+            a {
+                text-decoration: none;
+                color: white;
+
+            }
+
+            .logo {
+                position: absolute;
+                height: 50px;
+                left: 6px;
+                bottom: 11px;
+
+            }
+
+            .sign-in {
+                position: absolute;
+                right: 67px;
+                top: 24px;
+            }
+        }
+
+        footer {
+            height: 70px;
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 20px;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+
+            ul {
+                display: flex;
+                flex-direction: row;
+                gap: 20px;
+                padding: 0px 20px;
+            }
+
+            li {
+                list-style: none;
+            }
+
+            a {
+                text-decoration: none;
+                color: white;
+            }
+        }
+
+        main {
+            flex: 1;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            section {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+
+        }
+
+        main section {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            column-gap: 16px;
+            padding: 20px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        main h1,
+        main p {
+            width: 100%;
+        }
+
+        main h1 {
+            font-size: 52px;
+            line-height: 1.2;
+        }
+
+        .first {
+            color: #111111;
+        }
+
+        .second {
+            color: #6366f1;
+        }
+
+        .third {
+            font-size: 19px;
+            color: #555555;
+            margin: 24px 0 38px;
+        }
+
+        .button1,
+        .button2 {
+            width: 188px;
+            height: 52px;
+            border: 2px solid #6366f1;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .button1 {
+            background-color: #6366f1;
+            color: white;
+        }
+
+        .button2 {
+            background-color: white;
+            color: #6366f1;
+        }
+
+        .button1:hover,
+        .button2:hover {
+            background-color: #4f46e5;
+            border-color: #4f46e5;
+            color: white;
+        }
+
+        /* Tablets */
+        @media (max-width: 900px) {
+            header ul {
+                gap: 40px;
+            }
+
+            main h1 {
+                font-size: 42px;
+            }
+        }
+
+        /* Mobiles and small tablets */
+        @media (max-width: 700px) {
+            body {
+                height: auto;
+                min-height: 100vh;
+            }
+
+            header {
+                height: auto;
+                padding-top: 70px;
+                /* room for logo and Sign in */
+            }
+
+            header .logo {
+                height: 40px;
+                top: 15px;
+                bottom: auto;
+                left: 12px;
+            }
+
+            header .sign-in {
+                right: 16px;
+            }
+
+            header ul {
+                height: 50px;
+                gap: 24px;
+            }
+
+            main {
+                padding: 40px 0;
+            }
+
+            main h1 {
+                font-size: 32px;
+            }
+
+            .third {
+                font-size: 16px;
+            }
+
+            footer {
+                height: auto;
+                flex-direction: column;
+                gap: 12px;
+                padding: 20px;
+                text-align: center;
+            }
+
+            footer ul {
+                padding: 0;
+            }
+        }
+
+        /* Small mobiles */
+        @media (max-width: 480px) {
+            main h1 {
+                font-size: 28px;
+            }
+
+            .button1,
+            .button2 {
+                width: 100%;
+                margin-bottom: 12px;
+            }
+        }
+ 
