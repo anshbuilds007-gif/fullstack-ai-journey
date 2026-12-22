@@ -161,67 +161,83 @@
             text-decoration: none;
         }
 
-        /* Responsive fixes */
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            height: auto;
-            min-height: 100vh;
-            min-height: 100dvh;
-        }
-
-        header ul {
-            gap: clamp(20px, 10vw, 150px);
-            padding: 0 16px;
-        }
-
-        section {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 0 16px;
-        }
-
-        form {
-            width: 100%;
-            max-width: 320px;
-        }
-
-        form br {
-            display: none;
-        }
-
-        .input {
-            font-size: 16px;
-            /* stops iPhones zooming in when typing */
-        }
-
-        footer {
-            height: auto;
-            min-height: 70px;
-            flex-wrap: wrap;
-            gap: 12px;
-            padding: 16px 24px;
-        }
-
-        footer ul {
-            height: auto;
-        }
-
-        @media (max-width: 600px) {
-            footer {
-                flex-direction: column;
-                justify-content: center;
-                text-align: center;
-                font-size: 14px;
-            }
-        }
-
         .logo {
             position: absolute;
             top: 18px;
             left: 5px;
         }
+
+        /* Tablets and phones */
+@media (max-width: 1000px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    header {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 12px;
+    }
+
+    .logo {
+        position: static;
+        max-width: 100%;
+    }
+
+    header ul {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 10px clamp(20px, 6vw, 60px);
+    }
+
+    section {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+
+    form {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .input {
+        font-size: 16px;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    footer {
+        height: auto;
+        flex-direction: column;
+        gap: 10px;
+        padding: 16px 12px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    footer ul {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Short screens, such as a phone held sideways */
+@media (max-height: 700px) {
+    body {
+        height: auto;
+        min-height: 100dvh;
+    }
+}
+
+
     
