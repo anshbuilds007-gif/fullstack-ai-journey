@@ -1,0 +1,227 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            height: 70px;
+            background-color: black;
+            color: white;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            position: relative;
+
+
+            ul {
+                height: 70px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                gap: 150px;
+
+            }
+
+            li {
+                list-style: none;
+            }
+
+            a {
+                text-decoration: none;
+                color: white;
+            }
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+
+
+        footer {
+            height: 70px;
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 24px;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+
+            ul {
+                height: 70px;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 24px;
+
+
+
+            }
+
+            li {
+                list-style: none;
+
+            }
+
+            a {
+                text-decoration: none;
+                color: white;
+            }
+        }
+
+        main {
+            flex: 1;
+            background-color: #e8eef5;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 24px 0;
+        }
+
+        form {
+            box-sizing: border-box;
+            width: 280px;
+            padding: 24px;
+            background-color: #ffffff;
+            color: #1f1f1f;
+            border-radius: 12px;
+            font-family: Inter, Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .main_heading {
+            margin: 0 0 16px;
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .label {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .input {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 12px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .forgot-password {
+            display: block;
+            margin: -4px 0 16px;
+            text-align: right;
+            font-size: 12px;
+        }
+
+        .forgot-password,
+        .forgot-password a {
+            color: #185fa5;
+            text-decoration: none;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 10px;
+            background-color: #185fa5;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .login-button:hover {
+            background-color: #0c447c;
+        }
+
+        .no-account {
+            margin: 16px 0 0;
+            text-align: center;
+            color: #555555;
+        }
+
+        .sign-up {
+            color: #185fa5;
+            text-decoration: none;
+        }
+
+        /* Responsive fixes */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            height: auto;
+            min-height: 100vh;
+            min-height: 100dvh;
+        }
+
+        header ul {
+            gap: clamp(20px, 10vw, 150px);
+            padding: 0 16px;
+        }
+
+        section {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 0 16px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 320px;
+        }
+
+        form br {
+            display: none;
+        }
+
+        .input {
+            font-size: 16px;
+            /* stops iPhones zooming in when typing */
+        }
+
+        footer {
+            height: auto;
+            min-height: 70px;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 16px 24px;
+        }
+
+        footer ul {
+            height: auto;
+        }
+
+        @media (max-width: 600px) {
+            footer {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                font-size: 14px;
+            }
+        }
+
+        .logo {
+            position: absolute;
+            top: 18px;
+            left: 5px;
+        }
+    
