@@ -1,0 +1,368 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            height: 70px;
+            background-color: black;
+            color: white;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            position: relative;
+
+
+            ul {
+                height: 70px;
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-end;
+                align-items: center;
+                gap: 35px;
+                padding: 0px 100px;
+
+            }
+
+            li {
+                list-style: none;
+            }
+
+            a {
+                text-decoration: none;
+                color: white;
+            }
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+            background-color: white;
+        }
+
+        footer {
+            height: 70px;
+            background-color: black;
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+
+
+            a {
+
+                color: white;
+            }
+        }
+
+        .logo {
+            position: absolute;
+            height: 43px;
+            left: 8px;
+            top: 10px;
+        }
+
+        section.one {
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 10px 20px;
+            text-align: center;
+            background-color: #f4f4f5;
+            color: #18181b;
+            font-family: "Inter", sans-serif;
+            line-height: 1.6;
+        }
+
+        section.one h1 {
+            max-width: 700px;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        section.one p {
+            font-size: 16px;
+            font-weight: 400;
+            color: #52525b;
+        }
+
+        section.one button {
+            margin-top: 8px;
+            padding: 10px 20px;
+            background-color: #4ade80;
+            color: #000000;
+            border: none;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        section.two {
+            min-height: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 20px;
+            text-align: center;
+            background-color: white;
+            color: #18181b;
+            font-family: "Inter", sans-serif;
+            line-height: 1.6;
+        }
+
+        section.two h2 {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        section.two p {
+            max-width: 600px;
+            font-size: 16px;
+            font-weight: 400;
+            color: #52525b;
+        }
+
+        .box {
+            width: 280px;
+            min-height: 130px;
+            padding: 20px;
+            border: 1px solid #e4e4e7;
+            border-radius: 8px;
+            background-color: white;
+            color: #18181b;
+            font-family: "Inter", sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .box p {
+            color: #52525b;
+        }
+
+        section.three {
+            min-height: 150px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px 20px;
+            background-color: white;
+
+        }
+
+        /* Tablets and small laptops */
+        @media (max-width: 1024px) {
+            header ul {
+                padding: 0 24px;
+            }
+
+            section.three {
+                flex-wrap: wrap;
+                padding: 30px 20px;
+            }
+        }
+
+        /* Phones */
+        @media (max-width: 700px) {
+            header {
+                height: auto;
+                padding: 10px;
+            }
+
+            header .logo {
+                position: static;
+                display: block;
+                margin: 0 auto;
+            }
+
+            header ul {
+                height: auto;
+                justify-content: center;
+                gap: 24px;
+                padding: 10px 0 0;
+            }
+
+            section.one h1 {
+                font-size: 28px;
+            }
+
+            section.one,
+            section.two {
+                padding: 40px 20px;
+            }
+
+            section.three {
+                flex-direction: column;
+            }
+
+            .box {
+                width: 100%;
+                max-width: 340px;
+            }
+
+            footer {
+                height: auto;
+                padding: 20px 10px;
+                text-align: center;
+                overflow-wrap: anywhere;
+            }
+        }
+
+        /* Very small phones */
+        @media (max-width: 360px) {
+            section.one h1 {
+                font-size: 24px;
+            }
+
+            header ul {
+                gap: 16px;
+            }
+        }
+
+        /* Full HD TVs and large monitors */
+        @media (min-width: 1600px) {
+
+            header,
+            header ul {
+                height: 100px;
+            }
+
+            header a,
+            footer {
+                font-size: 22px;
+            }
+
+            header ul {
+                gap: 50px;
+            }
+
+            .logo {
+                height: 60px;
+                top: 20px;
+                left: 24px;
+            }
+
+            main {
+                display: flex;
+                flex-direction: column;
+            }
+
+            section.one,
+            section.two,
+            section.three {
+                flex: 1 0 auto;
+            }
+
+            section.one h1 {
+                max-width: 1200px;
+                font-size: 56px;
+            }
+
+            section.one p,
+            section.two p,
+            section.one button {
+                font-size: 24px;
+            }
+
+            section.two p {
+                max-width: 900px;
+            }
+
+            section.two h2 {
+                font-size: 42px;
+            }
+
+            .box {
+                width: 420px;
+                min-height: 190px;
+                padding: 30px;
+                font-size: 22px;
+            }
+
+            footer {
+                height: 100px;
+            }
+        }
+
+        /* 4K TVs */
+        @media (min-width: 2500px) {
+
+            header,
+            header ul {
+                height: 180px;
+            }
+
+            header a,
+            footer {
+                font-size: 40px;
+            }
+
+            header ul {
+                gap: 90px;
+            }
+
+            .logo {
+                height: 110px;
+                top: 35px;
+                left: 48px;
+            }
+
+            section.one {
+                gap: 30px;
+            }
+
+            section.one h1 {
+                max-width: 2400px;
+                font-size: 110px;
+            }
+
+            section.one p,
+            section.two p,
+            section.one button {
+                font-size: 44px;
+            }
+
+            section.one button {
+                padding: 24px 48px;
+            }
+
+            section.two p {
+                max-width: 1800px;
+            }
+
+            section.two h2 {
+                font-size: 80px;
+            }
+
+            section.three {
+                gap: 48px;
+            }
+
+            .box {
+                width: 800px;
+                min-height: 360px;
+                padding: 56px;
+                font-size: 40px;
+            }
+
+            footer {
+                height: 180px;
+            }
+        }
